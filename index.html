@@ -99,7 +99,7 @@
         <!-- CELEBRACIONES -->
         <section class="block">
             <div class="fade-in">
-                <h2 class="script-title">Celebraciones</h2>
+                <h2 class="script-title">Ceremonia & Celebración</h2>
 
                 <div class="timeline-clean">
                     <!-- BLOQUE CIVIL -->
@@ -117,18 +117,16 @@
                         <div class="timeline-divider"></div>
                     </div>
 
-                    <!-- FIESTA -->
+                 <!-- FIESTA -->
                     <div class="timeline-item">
                         <span class="item-tag">CEREMONIA & FIESTA</span>
-                        <h3>Sábado 24 de Abril, 2027</h3>
+                        <h3>Sábado 24 de Abril, 2027  18:00 hs</h3>
                         <p class="item-venue">Buenos Aires Golf Club</p>
                         <div class="item-links">
-                            <a href="https://maps.google.com/?q=Buenos+Aires+Golf+Club" target="_blank">VER MAPA →</a>
-                            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+Roc%C3%ADo+%26+Dami%C3%A1n&dates=20270424/20270425&details=Boda+en+Buenos+Aires+Golf+Club&sf=true&output=xml" target="_blank">AGENDAR →</a>
-                        </div>
+                             <!--<a href="https://maps.google.com/?q=Buenos+Aires+Golf+Club" target="_blank">VER MAPA →</a> -->
+<a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+Roc%C3%ADo+%26+Dami%C3%A1n+%2818%3A00+hs%29&dates=20270424/20270425&details=Ceremonia+y+Fiesta+a+las+18%3A00+hs+en+Buenos+Aires+Golf+Club&location=Buenos+Aires+Golf+Club&sf=true&output=xml" target="_blank">AGENDAR </a>                        </div>
                     </div>
                 </div>
-
                 <figure class="venue-photo">
                     <img src="images/lugar.jpg" alt="Buenos Aires Golf Club" loading="lazy"
                          onerror="this.closest('figure').style.display='none'">
@@ -148,7 +146,7 @@
             </div>
         </section>
 
-        <!-- REGALOS -->
+      <!-- REGALOS -->
         <section class="block">
             <div class="fade-in">
                 <h2 class="script-title">Mesa de regalos</h2>
@@ -159,16 +157,51 @@
                 </button>
 
                 <div class="bank-clean" id="bank-details" style="display: none;">
-                    <div class="bank-row">
-                        <p><span>ALIAS:</span> <strong id="alias-text">boda.rocio.damian</strong></p>
-                        <button type="button" class="btn-copy-underline" onclick="copyAlias()">COPIAR →</button>
+                    
+                    <!-- CUENTA EN PESOS -->
+                    <div class="bank-account-group" style="margin-bottom: 1.5rem;">
+                        <p class="small-caption" style="margin-bottom: 0.5rem; font-weight: 600; letter-spacing: 0.08em;">CUENTA EN PESOS</p>
+                        <div class="bank-row">
+                            <p><span>ALIAS:</span> <strong id="alias-ars">Rocio.dami.boda</strong></p>
+                            <button type="button" class="btn-copy-underline" onclick="copyText('alias-ars', this)">COPIAR →</button>
+                        </div>
+                        <div class="bank-row">
+                            <p><span>CBU:</span> 00706977-30004021821999</p>
+                        </div>
+                        <div class="bank-row">
+                            <p><span>CTA:</span> 4021821-9 697-9</p>
+                        </div>
+                        <div class="bank-row">
+                            <p><span>BANCO:</span> Banco Galicia</p>
+                        </div>
+                        <div class="bank-row">
+                            <p><span>TITULAR:</span> Rocío Ruiz (CUIL: 27321513765)</p>
+                        </div>
                     </div>
-                    <div class="bank-row">
-                        <p><span>CBU:</span> 0000000000000000000000</p>
+
+                    <hr style="border: 0; border-top: 1px solid rgba(0,0,0,0.1); margin: 1.2rem 0;">
+
+                    <!-- CUENTA EN DÓLARES -->
+                    <div class="bank-account-group">
+                        <p class="small-caption" style="margin-bottom: 0.5rem; font-weight: 600; letter-spacing: 0.08em;">CUENTA EN DÓLARES</p>
+                        <div class="bank-row">
+                            <p><span>ALIAS:</span> <strong id="alias-usd">Boda.rodami.dolares</strong></p>
+                            <button type="button" class="btn-copy-underline" onclick="copyText('alias-usd', this)">COPIAR →</button>
+                        </div>
+                        <div class="bank-row">
+                            <p><span>CBU:</span> 00706977-31004016359710</p>
+                        </div>
+                        <div class="bank-row">
+                            <p><span>CTA:</span> 4016359-7 697-1</p>
+                        </div>
+                        <div class="bank-row">
+                            <p><span>BANCO:</span> Banco Galicia</p>
+                        </div>
+                        <div class="bank-row">
+                            <p><span>TITULAR:</span> Rocío Ruiz (CUIL: 27321513765)</p>
+                        </div>
                     </div>
-                    <div class="bank-row">
-                        <p><span>TITULAR:</span> Rocío & Damián</p>
-                    </div>
+
                 </div>
             </div>
         </section>

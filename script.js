@@ -295,17 +295,13 @@ function toggleBankDetails() {
     }
 }
 
-function copyAlias() {
-    const aliasElem = document.getElementById('alias-text');
-    if (!aliasElem) return;
-
-    navigator.clipboard.writeText(aliasElem.innerText).then(() => {
-        const btn = document.querySelector('.btn-copy-underline');
-        if (btn) {
-            btn.innerText = '¡COPIADO!';
-            setTimeout(() => {
-                btn.innerText = 'COPIAR →';
-            }, 2000);
-        }
+function copyText(elementId, buttonElement) {
+    const textToCopy = document.getElementById(elementId).innerText;
+    navigator.clipboard.writeText(textToCopy).then(() => {
+        const originalText = buttonElement.innerText;
+        buttonElement.innerText = "¡COPIADO! ✓";
+        setTimeout(() => {
+            buttonElement.innerText = originalText;
+        }, 2000);
     });
 }
